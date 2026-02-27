@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+crewai
+crewai-tools
+langchain-aws
+langchain-community
+pypdf
+python-dotenv
+celery
+redis
+sqlalchemy
